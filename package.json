@@ -28,7 +28,7 @@
     "tailwind-merge": "3.6.0",
     "zod": "^3.25.76",
     "petite-vue": "0.4.1",
-    "hono": "4.13.16",
+    "hono": "4.13.26",
     "typanion": "3.14.0"
   },
   "devDependencies": {
